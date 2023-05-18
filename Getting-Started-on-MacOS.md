@@ -44,7 +44,7 @@ Naviagate to where you want to clone the repository (**Do not use a directory wh
 ```bash
 git clone git@github.com:dfo-osdt/osp.git
 ```
-Park Valet in the smae directory which contains /osp
+Park Valet in the same directory which contains /osp
 ```bash
 valet park
 ```
