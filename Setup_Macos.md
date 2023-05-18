@@ -93,6 +93,7 @@ At this point the application should be running. Begin using the application by 
 After pulling changes from the main repository you must update composer and pnpm with the following commands
 ```bash
 composer install
+pnpm install
 pnpm build
 ```
 Verify that your local copy is still functional with a test
