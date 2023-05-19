@@ -1,5 +1,13 @@
 ## MacOS - Getting Started using Brew
 The following steps are completed using the *Terminal* application. All required software libraries are available from the [Brew](https://brew.sh/) package manager.
+### Required Libraries
+- [PHP](https://www.php.net/docs.php)
+- [Laravel](https://laravel.com/docs/10.x/installation)
+- [Valet](https://laravel.com/docs/10.x/valet)
+- [Node.js](https://nodejs.org/en/docs)
+- [npm.js](https://docs.npmjs.com/)
+- [pnpm.js](https://pnpm.io/motivation)
+- [MySQL](https://dev.mysql.com/doc/)
 ### Install Required Libraries
 Before we start
 ```bash
