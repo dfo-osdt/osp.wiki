@@ -94,7 +94,7 @@ pnpm build
 ```
 ### Running the application
 At this point the application should be running. Begin using the application by navigating to [osp.test](http://osp.test). Test the login server with the credentials:
--   author@vinnet.dev
+-   author@test.local
 - password 
 
 ### Maintaining your local copy
