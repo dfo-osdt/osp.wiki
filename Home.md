@@ -2,5 +2,5 @@
 
 ## Get Started
 ### MacOS
-[Application Setup Guide](https://github.com/dfo-osdt/osp/wiki/Setup_Macos)
+[Getting Started on MacOS](https://github.com/dfo-osdt/osp/wiki/Getting-Started-on-MacOS)
 
