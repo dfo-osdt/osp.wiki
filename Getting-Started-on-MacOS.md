@@ -13,8 +13,9 @@ Before we start
 ```bash
 brew update
 ```
-#### PHP, Laravel, Valet
+#### Docker, PHP, Laravel, Valet
 ```bash
+brew install --cask docker
 brew install php
 composer global require laravel/valet
 valet install
@@ -29,24 +30,26 @@ brew install node
 brew install corepack
 npm install -g @vue/cli
 ```
+#### Docker
+Launch Docker through through Spotlight or CLI with the command:
+```brew
+docker.app
+``` 
 #### MySQL
+The MySQL server will be initiated in a Docker container.
+Install the official MySQL Docker image:
 ```bash
-brew install mysql
+docker pull mysql
 ```
-To initialize the Data Directory: 
-Change directories to where MySQL is installed. It may be located in one of these locations
-```bash
-/usr/local/mysql
-/opt/homebrew/Cellar/mysql/X.X.XX
+Create the MySQL instance and set the master password:
+```brew
+docker run --name osp -p 3306:3306 -e MYSQL_ROOT_PASSWORD=password -d mysql
 ```
-For local development the root@localhost account can be initialized without a password
-```bash
-bin/mysqld --initialize-insecure
+Check that the MySQL image in running by running,
+```brew
+docker ps
 ```
-Start the MySQL server 
-```bash
-mysql.server start
-```
+
 ### Setting up the OSP Project
 Naviagate to where you want to clone the repository (**Do not use a directory which is backed up by iCloud**) 
 ```bash
@@ -67,11 +70,11 @@ APP_URL=http://osp.test
 FRONTEND_URL=http://osp.test
 
 DB_CONNECTION=mysql
-DB_HOST=127.0.0.1
+DB_HOST=0.0.0.0
 DB_PORT=3306
 DB_DATABASE=osp
 DB_USERNAME=root
-DB_PASSWORD=
+DB_PASSWORD=password
 
 CACHE_DRIVER=array
 ```
@@ -107,4 +110,21 @@ pnpm build
 Verify that your local copy is still functional with a test
 ```bash
 php artisan test --parallel
+```
+### Docker MySQL
+Launch Docker
+```bash
+open -a docker
+```
+Start MySQL Container
+```bash
+docker start osp
+```
+Check active containers
+```bash
+docker ps
+```
+Stop MySQL Container
+```bash
+docker stop osp
 ```
